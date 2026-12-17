@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-16",
+  "title": "Mateando News",
+  "generated_at": "2026-12-16T20:00:00-03:00",
+  "articles": [
+    {
+      "section": "politica",
+      "headline": "PRUEBA: titular de política",
+      "summary": "Resumen de ejemplo de política.",
+      "body": "Texto de ejemplo para la sección Política. No es una noticia real.",
+      "source_name": "PRUEBA",
+      "source_url": "https://example.com/prueba",
+      "source_published_at": null,
+      "verification_status": "unconfirmed",
+      "image_url": null
+    },
+    {
+      "section": "economia",
+      "headline": "PRUEBA: titular de economía",
+      "summary": "Resumen de ejemplo de economía.",
+      "body": "Texto de ejemplo para la sección Economía. No es una noticia real.",
+      "source_name": "PRUEBA",
+      "source_url": "https://example.com/prueba",
+      "source_published_at": null,
+      "verification_status": "unconfirmed",
+      "image_url": null
+    },
+    {
+      "section": "sociedad",
+      "headline": "PRUEBA: titular de sociedad",
+      "summary": "Resumen de ejemplo de sociedad.",
+      "body": "Texto de ejemplo para la sección Sociedad. No es una noticia real.",
+      "source_name": "PRUEBA",
+      "source_url": "https://example.com/prueba",
+      "source_published_at": null,
+      "verification_status": "unconfirmed",
+      "image_url": null
+    },
+    {
+      "section": "cultura",
+      "headline": "PRUEBA: titular de cultura",
+      "summary": "Resumen de ejemplo de cultura.",
+      "body": "Texto de ejemplo para la sección Cultura y Actualidad. No es una noticia real.",
+      "source_name": "PRUEBA",
+      "source_url": "https://example.com/prueba",
+      "source_published_at": null,
+      "verification_status": "unconfirmed",
+      "image_url": null
+    }
+  ],
+  "history": {
+    "events": [
+      {
+        "year": 1900,
+        "text": "PRUEBA: evento de ejemplo, no es un dato histórico.",
+        "scope": "uruguay",
+        "source_name": "PRUEBA",
+        "source_url": "https://example.com/prueba",
+        "verification_status": "unconfirmed"
+      }
+    ],
+    "people": [
+      {
+        "name": "PRUEBA: persona de ejemplo",
+        "kind": "birth",
+        "year": 1900,
+        "text": "PRUEBA: texto de ejemplo, no es un dato histórico.",
+        "source_name": "PRUEBA",
+        "source_url": "https://example.com/prueba",
+        "verification_status": "unconfirmed"
+      }
+    ],
+    "song": {
+      "title": "PRUEBA: canción de ejemplo",
+      "artist": "PRUEBA: intérprete de ejemplo",
+      "composer": null,
+      "year": null,
+      "genre": "PRUEBA",
+      "why": "PRUEBA: esta recomendación es solo de ejemplo.",
+      "listen_url": "https://example.com/prueba",
+      "source_url": "https://example.com/prueba"
+    }
+  }
+}
