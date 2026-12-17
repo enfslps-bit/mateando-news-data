@@ -1,0 +1,16 @@
+name: Clasificar noticias (prueba)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  clasificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recolectar
+        run: python3 scripts/recolectar.py
+      - name: Clasificar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/clasificar.py
